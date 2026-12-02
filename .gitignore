@@ -1,0 +1,29 @@
+# Visual Studio user and workspace state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output directories
+[Dd]ebug/
+[Rr]elease/
+[Xx]64/
+[Xx]86/
+[Bb]in/
+[Oo]bj/
+
+# Compiled artifacts and intermediate files
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.ipch
+*.iobj
+*.ipdb
+*.tlog/
+*.recipe
+*.lastbuildstate
+*.log
